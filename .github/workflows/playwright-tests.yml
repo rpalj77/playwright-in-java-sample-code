@@ -2,6 +2,7 @@ name: Playwright Tests
 
 # Trigger the workflow on every push to any branch
 on:
+  workflow_dispatch:
   push:
     branches:
       - '**'  # Run on every branch for every commit
